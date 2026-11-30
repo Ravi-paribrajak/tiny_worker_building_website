@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" class="building">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0b0d">
+<meta property="og:title" content="Ravi Paribrajak — Developer & tech creator">
+<meta property="og:description" content="Mac apps, iPhone apps and 3D websites, built on camera. Code for every one.">
+<meta property="og:image" content="assets/media/self-building/poster.webp">
+<link rel="icon" href="assets/ravi.webp">
+<title>Ravi Paribrajak — Developer &amp; Creative Coder</title>
+<meta name="description" content="Ravi Paribrajak builds Mac apps, iPhone apps and 3D websites, films how they got made, and ships the source code. YouTube: @Ravi_Paribrajak">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="stage">
+<div id="page">
+  <header class="nav">
+    <a class="logo" href="#top">RP<span>.</span></a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about-me">About</a>
+      <a href="#code">Code</a>
+      <a class="btn btn-sm btn-primary" id="btnSub" href="https://www.youtube.com/@Ravi_Paribrajak?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="about">
+      <div class="hero-main">
+        <p class="eyebrow" id="eyebrow">Developer · Tech creator · Builds in public</p>
+        <div class="h1wrap"><h1 id="heading"><span>Ravi</span> <span class="hl">Paribrajak</span></h1></div>
+      </div>
+      <aside class="pass" id="passCard" aria-label="About Ravi">
+        <div class="pass-top"><span>SITE PASS</span><span>No. 001</span></div>
+        <div class="pass-id">
+          <img src="assets/ravi.webp" alt="Ravi Paribrajak" width="84" height="84">
+          <div>
+            <p class="pass-name">Ravi Paribrajak</p>
+            <p class="pass-role">Developer &amp; tech creator</p>
+            <a class="pass-handle" data-link="youtube" href="#">@Ravi_Paribrajak</a>
+          </div>
+        </div>
+        <div class="pass-foot"><span>Access: all areas</span><i class="barcode" aria-hidden="true"></i></div>
+      </aside>
+      <div class="hero-row">
+        <p class="about" id="aboutLine">I build apps for Mac, iPhone and the web, then film how they got made. Every build ships with its source code.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" id="btn1" href="#projects">See projects</a>
+          <a class="btn btn-ghost" id="btn2" data-link="youtube" href="#">Watch on YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section-head">
+        <h2 id="projTitle">Things I built</h2>
+        <p class="meta" id="projMeta">Tap a build for the full work order</p>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="cta" id="code">
+      <div class="cta-box" id="ctaBox">
+        <div class="cta-text">
+          <h2 id="ctaTitle">Want the code?</h2>
+          <p id="ctaSub">Every build ships with its source. The link is under each Short on <strong>@Ravi_Paribrajak</strong>.</p>
+        </div>
+        <a class="btn btn-primary btn-lg" id="btnCode" data-link="youtube" href="#">Get the code →</a>
+      </div>
+    </section>
+
+    <!-- ===== below the fold: not part of the build animation ===== -->
+    <section class="numbers" aria-label="By the numbers">
+      <div class="stats" id="statsRow"></div>
+    </section>
+
+    <section class="about-me" id="about-me">
+      <div class="about-left">
+        <p class="label">How I got here</p>
+        <blockquote>If I can't explain it in a sixty-second video, I haven't finished building it.</blockquote>
+        <p class="about-p">Software comes first. Hardware is the hobby that keeps the videos fun. My channels are in English and reach viewers well outside India.</p>
+        <div class="bench">
+          <p class="label">On the bench right now</p>
+          <ul>
+            <li><b>RAG over my own code</b><span>A system that answers questions about every project I've written.</span></li>
+            <li><b>An AI agency</b><span>Learning LLMs in public, one demo at a time.</span></li>
+          </ul>
+        </div>
+      </div>
+      <ol class="story" id="story"></ol>
+    </section>
+
+    <section class="more" id="more">
+      <div class="section-head">
+        <h2>More Shorts</h2>
+        <a class="meta" data-link="youtube" href="#">All 100+ on YouTube →</a>
+      </div>
+      <div class="shelf" id="shelf"></div>
+    </section>
+
+    <section class="stack">
+      <div class="section-head"><h2>What I build with</h2></div>
+      <div class="stack-groups" id="stackGroups"></div>
+    </section>
+
+    <section class="contact">
+      <p class="label">Got something to build?</p>
+      <h2>I take on apps, 3D websites and brand collaborations.</h2>
+      <div class="socials">
+        <a class="btn btn-primary" data-link="youtube" href="#">YouTube</a>
+        <a class="btn btn-ghost" data-link="instagram" href="#">Instagram</a>
+        <a class="btn btn-ghost" data-link="github" href="#">GitHub</a>
+      </div>
+    </section>
+
+    <footer id="footer">
+      <span>© 2026 Ravi Paribrajak</span>
+      <span class="foot-note">Built by 100 tiny workers · press <kbd>R</kbd> to watch them again</span>
+    </footer>
+  </main>
+</div>
+
+<canvas id="fg" aria-hidden="true"></canvas>
+</div>
+
+<div id="grain" aria-hidden="true"></div>
+
+<div id="hud" aria-hidden="true"><span class="rec">●</span><span id="hudLabel">LIVE BUILD</span><span id="hudTime">00.0s</span><span class="sep">·</span><span>ON SITE</span><span id="hudCount">000</span><span class="bar"><i id="hudBar"></i></span></div>
+
+<div id="stamp" aria-hidden="true">
+  <div class="s1">★ BUILT BY ★</div>
+  <div class="s2">100 TINY<br>WORKERS</div>
+  <div class="s3">IN 25s</div>
+</div>
+
+<button id="mute" type="button" aria-label="Toggle sound" title="Sound (M)">
+  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="waves" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><path class="x" d="M16 9l6 6M22 9l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+</button>
+
+<div id="toast" aria-live="polite"></div>
+
+<div id="help" hidden>
+  <p class="help-title">FILMING CONTROLS</p>
+  <ul>
+    <li><kbd>R</kbd> restart the build</li>
+    <li><kbd>S</kbd> slow-motion</li>
+    <li><kbd>H</kbd> hide cursor (clean mode)</li>
+    <li><kbd>F</kbd> fullscreen</li>
+    <li><kbd>M</kbd> mute</li>
+    <li><kbd>L</kbd> loop (demolish + rebuild)</li>
+    <li><kbd>P</kbd> pause</li>
+    <li><kbd>?</kbd> this panel</li>
+  </ul>
+</div>
+
+<div id="start">
+  <div class="start-card">
+    <p class="start-kicker">TINY WORKS CO. · SITE #001</p>
+    <h2>100 tiny workers are waiting.</h2>
+    <button id="go" type="button">▶ START THE BUILD</button>
+    <p class="start-note">Click anywhere · sound on</p>
+    <div class="keys">
+      <span><kbd>R</kbd> restart</span><span><kbd>S</kbd> slow-mo</span><span><kbd>H</kbd> hide cursor</span><span><kbd>F</kbd> fullscreen</span><span><kbd>M</kbd> mute</span><span><kbd>L</kbd> loop</span><span><kbd>P</kbd> pause</span>
+    </div>
+    <a href="#" id="skip">Skip to the finished site</a>
+  </div>
+</div>
+
+<div id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="m-title">
+  <div class="m-backdrop"></div>
+  <article class="m-panel">
+    <div class="m-stripe" aria-hidden="true"></div>
+    <div class="m-scroll"><div class="m-body"></div></div>
+    <nav class="m-nav">
+      <button class="m-prev" type="button">← Prev</button>
+      <span class="m-count"></span>
+      <button class="m-next" type="button">Next →</button>
+      <button class="m-close" type="button" aria-label="Close">✕ Close</button>
+    </nav>
+  </article>
+</div>
+
+<script src="data.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
